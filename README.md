@@ -1,4 +1,4 @@
-![Nwafor's Github Banner](https://res.cloudinary.com/webdot/image/upload/v1616273413/twitter-banner_1_eimahk.png)
+![Nwafor's Github Banner](https://res.cloudinary.com/webdot/image/upload/v1788537498/uche-banner_sz7dzb.gif)
 
 Hello there :wave:,
 
@@ -10,8 +10,8 @@ I also love writing about concepts and topics learnt during my tech journey. Che
 If you wish, you can find me on these platforms:
 
 - [LinkedIn](https://linkedin.com/in/nwaforuchechukwu)
-- [X @__webdot](https://twitter.com/__webdot)
-- [✉️ Mail](mailto:nwaforuchechukwu2007@gmail.com)
+- [X @__webdot](https://x.com/__webdot)
+- [✉️ Mail](mailto:web.uchechukwu@gmail.com)
 
 ## Technologies and Tools:
 <p align="left">
@@ -32,12 +32,12 @@ If you wish, you can find me on these platforms:
 ## :chart_with_upwards_trend:  My Github and WakaTime Stats
 <div style="display:flex;flex-direction:row;column-gap:16px;flex-wrap:wrap;justify-content:space-evenly">
   <a href="#" style="display:block;margin-bottom:8px">
-    <img align="center" src="https://github-stats-extended.vercel.app/api?username=webdott&show_icons=true&include_all_commits=true&theme=slateorange&border_radius=2" height="170" />
+    <img align="center" src="https://github-stats-extended.vercel.app/api?username=webdott&rank_icon=github&show_icons=true&include_all_commits=true&theme=slateorange&border_radius=2" height="200" />
   </a>
   <a href="#" style="display:block;margin-bottom:8px">
-    <img align="center" src="https://github-stats-extended.vercel.app/api/top-langs?username=webdott&layout=donut&langs_count=6&theme=slateorange&border_radius=2" height="170" />
+    <img align="center" src="https://github-stats-extended.vercel.app/api/top-langs?username=webdott&layout=donut&langs_count=6&theme=slateorange&border_radius=2" height="200" />
   </a>
   <a href="#" style="display:block;margin-bottom:8px">
-    <img align="center" src="https://github-stats-extended.vercel.app/api/wakatime?username=webdot&layout=compact&langs_count=6&display_format=percent&theme=slateorange&border_radius=2" height="170" />
+    <img align="center" src="https://github-stats-extended.vercel.app/api/wakatime?username=webdot&layout=compact&langs_count=6&display_format=percent&theme=slateorange&border_radius=2" height="200" />
   </a>
 </div>
