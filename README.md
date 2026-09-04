@@ -1,4 +1,4 @@
-![Nwafor's Github Banner](https://res.cloudinary.com/webdot/image/upload/v1788537498/uche-banner_sz7dzb.gif)
+![Nwafor's Github Banner][(https://res.cloudinary.com/webdot/image/upload/v1788537712/uche-banner_sz7dzb.gif)
 
 Hello there :wave:,
 
